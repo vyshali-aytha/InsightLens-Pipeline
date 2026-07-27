@@ -1,0 +1,19 @@
+{
+  "_comment": "InsightLens Pipeline Configuration — single source of truth for DB credentials and schema. Validation folder paths and required CSV headers now live exclusively in validation_config.json.",
+
+  "database": {
+    "host":     "localhost",
+    "port":     5432,
+    "dbname":   "InsightLens",
+    "user":     "postgres",
+    "password": "replace_me"
+  },
+
+  "schema": "insightlens",
+
+  "pipeline": {
+    "run_file_validation_first": true,
+    "skip_prompt_for_password":  false
+  }
+}
+

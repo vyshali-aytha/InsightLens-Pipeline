@@ -1,0 +1,71 @@
+{
+  "input_folder": "data",
+  "validation_success_folder": "validation_success",
+  "validation_failed_folder": "validation_failed",
+  "error_report_folder": "error_reports",
+  "db_config": {
+    "host": "localhost",
+    "port": 5432,
+    "database": "InsightLens",
+    "user": "postgres",
+    "password": "vyshu*123"
+  },
+  "required_headers": {
+    "CUSTOMER": [
+      "customer_id",
+      "customer_name",
+      "city",
+      "segment",
+      "gender",
+      "mobile",
+      "email",
+      "join_date"
+    ],
+    "SALES": [
+      "transaction_id",
+      "file_id",
+      "customer_id",
+      "product_id",
+      "store_id",
+      "transaction_date_time",
+      "payment_mode",
+      "quantity",
+      "unit_price",
+      "discount_amount",
+      "gross_amount",
+      "total_amount"
+    ],
+    "INVENTORY": [
+      "inventory_id",
+      "product_id",
+      "store_id",
+      "date",
+      "stock_capacity",
+      "reorder_level",
+      "available_stock",
+      "inventory_status"
+    ],
+    "RETURNS": [
+      "return_id",
+      "transaction_id",
+      "customer_id",
+      "product_id",
+      "return_date",
+      "return_qty",
+      "return_amount",
+      "reason",
+      "return_status"
+    ],
+    "PAYMENTS": [
+      "payment_id",
+      "transaction_id",
+      "store_id",
+      "customer_id",
+      "payment_method",
+      "payment_provider",
+      "payment_status",
+      "amount",
+      "is_active"
+    ]
+  }
+}
